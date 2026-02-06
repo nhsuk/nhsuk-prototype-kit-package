@@ -89,8 +89,7 @@
   },
   "files": [
     "lib",
-    "!lib/**/*.test.js",
-    "!lib/**/fixtures"
+    "!lib/**/*.test.js"
   ],
   "exports": {
     ".": {
