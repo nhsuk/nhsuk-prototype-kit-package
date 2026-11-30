@@ -69,6 +69,7 @@
     "@types/express-session": "^1.19.0",
     "@types/nunjucks": "^3.2.6",
     "@types/portscanner": "^2.1.4",
+    "@types/supertest": "^7.2.1",
     "@types/wait-on": "^5.3.4",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
