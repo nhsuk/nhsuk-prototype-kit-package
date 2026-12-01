@@ -129,6 +129,16 @@ Or you can choose to only use individual middleware functions:
 ```js
 import { middleware } from 'nhsuk-prototype-kit'
 
+// Check for unsafe paths before any routing
+app.use(middleware.checkRoutes)
+
+// Add password authentication middleware
+app.use(middleware.authentication)
+
+// Configure static assets
+middleware.configureStatic({ app })
+
+// Auto-routes
 app.use(middleware.autoRoutes)
 ```
 
