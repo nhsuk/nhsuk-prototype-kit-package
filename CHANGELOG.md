@@ -6,6 +6,7 @@
 
 - Normalise view paths on Windows before rendering
 - Restrict access to static assets without a password
+- Only automatically render `*.html` and `*.njk` view files, not other file types
 
 ## 8.6.0 - 10 November 2026
 
