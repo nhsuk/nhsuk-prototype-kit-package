@@ -1,5 +1,11 @@
 # NHS prototype kit Changelog
 
+## Unreleased
+
+### :wrench: **Maintenance and fixes**
+
+- Normalise view paths on Windows before rendering
+
 ## 8.6.0 - 10 November 2026
 
 ### :new: **New features**
