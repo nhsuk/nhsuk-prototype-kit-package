@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### :new: **New features**
+
+- Enable Nunjucks caching in production mode
+
 ### :wrench: **Maintenance and fixes**
 
 - Normalise view paths on Windows before rendering
