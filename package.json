@@ -43,6 +43,7 @@
     "esbuild-sass-plugin": "^3.7.0",
     "express-flash": "^0.0.2",
     "express-session": "^1.19.0",
+    "glob": "^14.0.6",
     "http-proxy-node16": "^1.0.6",
     "libphonenumber-js": "^1.13.17",
     "nodemon": "^3.1.14",
