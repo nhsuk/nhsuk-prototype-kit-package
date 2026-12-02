@@ -19,7 +19,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Run javascript tests
-        run: npm run test:ci
+        run: npm run test
       - name: Test resolving entry paths
         run: |
           node --eval "console.log(require.resolve('nhsuk-prototype-kit'))" --conditions import

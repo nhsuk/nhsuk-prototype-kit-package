@@ -124,9 +124,10 @@ export default defineConfig([
         'error',
         {
           ignores: [
-            // Ignore Node.js 22 experimental features
+            // Ignore Node.js experimental features
             'assert.partialDeepStrictEqual',
-            'assert/strict.partialDeepStrictEqual'
+            'assert/strict.partialDeepStrictEqual',
+            'test.mock.module'
           ]
         }
       ]
