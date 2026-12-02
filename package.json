@@ -6,7 +6,7 @@
   "main": "lib/index.js",
   "scripts": {
     "start": "npm start --workspace testapp",
-    "test": "node --test",
+    "test": "node --test --experimental-test-module-mocks",
     "lint:prettier": "prettier --cache --cache-location .cache/prettier --cache-strategy content --check .",
     "lint:prettier:fix": "prettier --write .",
     "lint:js": "eslint .",
