@@ -1,6 +1,9 @@
 {
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
+    "paths": {
+      "express/lib/view.js": ["./typings/express/view.d.ts"]
+    },
     "strictNullChecks": false,
     "types": ["node", "temporal-polyfill/types/global"]
   },
