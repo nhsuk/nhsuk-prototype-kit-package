@@ -8,6 +8,7 @@
   },
   "include": [
     "./typings/express/index.d.ts",
+    "./typings/nunjucks/index.d.ts",
     "./lib/**/*.cjs",
     "./lib/**/*.js",
     "./testapp/**/*.cjs",
