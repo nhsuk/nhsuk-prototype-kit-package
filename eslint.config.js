@@ -78,6 +78,9 @@ export default defineConfig([
         }
       ],
 
+      // TypeScript ESLint handles @ts-<directive> comments
+      'jsdoc/ts-ban-ts-comment': 'off',
+
       // Automatically use template strings
       'no-useless-concat': 'error',
       'prefer-template': 'error'
@@ -110,6 +113,13 @@ export default defineConfig([
       globals: globals.node
     },
     rules: {
+      '@typescript-eslint/ban-ts-comment': [
+        'error',
+        {
+          'ts-ignore': 'allow-with-description'
+        }
+      ],
+
       '@typescript-eslint/no-require-imports': 'off',
       '@typescript-eslint/unbound-method': 'off',
       '@typescript-eslint/no-unused-vars': [

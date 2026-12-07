@@ -1,10 +1,14 @@
 {
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
+    "paths": {
+      "express/lib/view.js": ["./typings/express/view.d.ts"]
+    },
     "types": ["node", "temporal-polyfill/types/global"]
   },
   "include": [
     "./typings/express/index.d.ts",
+    "./typings/nunjucks/index.d.ts",
     "./lib/**/*.cjs",
     "./lib/**/*.js",
     "./testapp/**/*.cjs",
