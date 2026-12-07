@@ -13,6 +13,7 @@
 - Only automatically render `*.html` and `*.njk` view files, not other file types
 - Security fix: prevent static asset routes from bypassing password protection
 - Security fix: prevent redirects to other websites via password or reset data pages
+- Security fix: prevent cross-site scripting (XSS) via Nunjucks `log` filter
 
 ## 8.6.0 - 10 November 2026
 
