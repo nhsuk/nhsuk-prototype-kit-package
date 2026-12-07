@@ -1,6 +1,6 @@
 # NHS prototype kit Changelog
 
-## Unreleased
+## 8.6.1 - 7 December 2026
 
 ### :new: **New features**
 
