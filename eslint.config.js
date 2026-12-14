@@ -4,13 +4,14 @@ import { fileURLToPath } from 'node:url'
 import { includeIgnoreFile } from '@eslint/config-helpers'
 import eslint from '@eslint/js'
 import pluginMarkdown from '@eslint/markdown'
+import { defineConfig, globalIgnores } from 'eslint/config'
 import configPrettier from 'eslint-config-prettier/flat'
 import pluginESx from 'eslint-plugin-es-x'
+import pluginImportX from 'eslint-plugin-import-x'
 import pluginJsdoc from 'eslint-plugin-jsdoc'
 import pluginNode from 'eslint-plugin-n'
 import pluginNodeImport from 'eslint-plugin-node-import'
 import pluginPromise from 'eslint-plugin-promise'
-import { defineConfig, globalIgnores } from 'eslint/config'
 import globals from 'globals'
 import pluginTypeScript from 'typescript-eslint'
 
@@ -22,6 +23,7 @@ export default defineConfig([
     files: ['**/*.{cjs,js}'],
     extends: [
       eslint.configs.recommended,
+      pluginImportX.configs['flat/recommended'],
       pluginJsdoc.configs['flat/recommended-typescript-flavor'],
       pluginPromise.configs['flat/recommended'],
       configPrettier
@@ -34,6 +36,37 @@ export default defineConfig([
       }
     },
     rules: {
+      // Turn off rules that are handled by TypeScript
+      // https://typescript-eslint.io/troubleshooting/typed-linting/performance/#eslint-plugin-import
+      'import-x/default': 'off',
+      'import-x/named': 'off',
+      'import-x/namespace': 'off',
+      'import-x/no-cycle': 'off',
+      'import-x/no-deprecated': 'off',
+      'import-x/no-named-as-default': 'off',
+      'import-x/no-named-as-default-member': 'off',
+      'import-x/no-unresolved': 'off',
+      'import-x/no-unused-modules': 'off',
+
+      // Check import or require statements are A-Z ordered
+      'import-x/order': [
+        'error',
+        {
+          'alphabetize': {
+            order: 'asc'
+          },
+          'groups': [
+            'builtin',
+            'external',
+            'internal',
+            ['parent', 'sibling'],
+            'index'
+          ],
+          'named': true,
+          'newlines-between': 'always'
+        }
+      ],
+
       // Check for valid formatting
       'jsdoc/check-line-alignment': [
         'warn',
