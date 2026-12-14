@@ -13,8 +13,10 @@ updates:
           - 'cookie-parser'
           - 'express'
           - 'express-*'
+          - 'libphonenumber-js'
           - 'nhsuk-frontend'
           - 'nunjucks'
+          - 'temporal-polyfill'
 
       build:
         patterns:
@@ -31,6 +33,7 @@ updates:
           - 'globals'
           - 'prettier'
           - 'typed-query-selector'
+          - 'typescript'
           - 'typescript-*'
 
       test:
