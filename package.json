@@ -46,7 +46,7 @@
     "libphonenumber-js": "^1.13.18",
     "nodemon": "^3.1.14",
     "portscanner": "^2.2.0",
-    "sass-embedded": "^1.108.2",
+    "sass-embedded": "^1.109.0",
     "temporal-polyfill": "^1.0.9",
     "wait-on": "^9.5.1"
   },
